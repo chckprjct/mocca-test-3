@@ -1,0 +1,9 @@
+.hepherus/COMMIT_MSG
+PROJECT_LOG.md
+
+# local settings and secrets
+.env
+.env.*
+!.env.example
+node_modules/
+look/
