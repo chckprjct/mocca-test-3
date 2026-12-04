@@ -1,0 +1,70 @@
+{
+  "doors": [
+    {
+      "entry_points": [
+        "Button",
+        "NavBar",
+        "Footer",
+        "PageWrapper",
+        "Card"
+      ],
+      "file": "src/core/ui.tsx",
+      "job": "styling",
+      "module": "core"
+    },
+    {
+      "entry_points": [
+        "siteConfig"
+      ],
+      "file": "src/core/config.ts",
+      "job": "config",
+      "module": "core"
+    },
+    {
+      "job": "data_access",
+      "not_applicable": "not applicable, because this is a fully static site with no database or API calls"
+    },
+    {
+      "job": "messages",
+      "not_applicable": "not applicable, because the site has no notifications, emails or messaging of any kind"
+    },
+    {
+      "job": "errors",
+      "not_applicable": "not applicable, because there are no async operations, API calls or user submissions that could produce runtime errors requiring centralised handling"
+    },
+    {
+      "job": "formatting",
+      "not_applicable": "not applicable, because there is no dynamic data to format — all content is static text"
+    },
+    {
+      "job": "auth",
+      "not_applicable": "not applicable, because there is no login, user accounts or access control"
+    },
+    {
+      "job": "logging",
+      "not_applicable": "not applicable, because this is a fully static site with no server-side logging"
+    }
+  ],
+  "modules": [
+    {
+      "folder": "src/core",
+      "name": "core",
+      "purpose": "Shared infrastructure: styling tokens, UI kit components (NavBar, Footer, PageWrapper, Button, Card), config, and deploy tooling."
+    },
+    {
+      "folder": "src/features/home",
+      "name": "home",
+      "purpose": "Home page — hero section, bakery name, tagline, hero image."
+    },
+    {
+      "folder": "src/features/breads",
+      "name": "breads",
+      "purpose": "Our Breads page — responsive grid of bread cards with name, description and image."
+    },
+    {
+      "folder": "src/features/contact",
+      "name": "contact",
+      "purpose": "Contact page — address, phone, opening hours, optional Google Maps embed."
+    }
+  ]
+}
